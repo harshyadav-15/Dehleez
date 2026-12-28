@@ -746,7 +746,7 @@ function App() {
               <section className="services-section">
                 <div className="section-heading"><div><h2>{t.chooseService}</h2><p>{t.chooseServiceSub}</p></div></div>
                 <div className="service-grid">
-                  {categoryLinks.map(({ title: itemTitle, description, icon: Icon, page: target, tint }) => (
+                 {categoryLinks.map(({ icon: Icon, page: target, tint }) => (
                     <button key={target} className={`service-tile ${tint}`} onClick={() => goToService(target)}>
                       <span className="service-tile-icon"><Icon size={22} strokeWidth={1.8} /></span>
                       <span className="service-tile-body"><strong>{target === "food" ? t.tileFoodTitle : target === "instamart" ? t.tileGroceryTitle : target === "dineout" ? t.tileDineoutTitle : t.tileScenesTitle}</strong><span>{target === "food" ? t.tileFoodDesc : target === "instamart" ? t.tileGroceryDesc : target === "dineout" ? t.tileDineoutDesc : t.tileScenesDesc}</span></span>
