@@ -37,3 +37,8 @@ data/
 node_modules/
 data/
 *.sqlite
+
+.env
+node_modules/
+data/
+*.sqlite
