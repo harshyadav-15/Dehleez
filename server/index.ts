@@ -92,4 +92,8 @@ async function start() {
   app.listen(config.port, () => console.info(`[Dehleez API] Listening on port ${config.port}`));
 }
 
-void start();
+if (!process.env.VERCEL) {
+  void start();
+}
+
+export default app;
